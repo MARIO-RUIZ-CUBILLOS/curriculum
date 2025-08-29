@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    padding:0;
+    margin:0;
+}
+
+
+.header {
+    padding: 2% 0% 0% 15%;
+}
+
+.header_menu_link {
+    font-size: 18px;
+    color: #22D4FD;
+    /* margin: 0 10px; */
+    /* padding: 5px 10px; */
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.header_menu_link:hover {
+    color: #007bff;
+}
+
+.header_menu {
+    display: flex;
+    gap: 80px;
+    /*justify-content: center; /* alinea horizonatalmente */
+     /*align-items: center;/* alinea verticalmente */
+}
+
+
+body{
+    background-color:#000000;
+    color:#f6f6f6;
+    height: 100vh;
+    box-sizing: border-box;
+}
+
+strong{
+    color:#22D4FD
+}
+
+span{
+            color: #22D4FD;
+            /*padding: 10px;*/
+}
+
+.parte-titulo{
+    color:red
+}
+
+.titulo-blog{
+    color:orange;
+    font-size: 36px;
+    font-family: "Krona One", sans-serif;
+}
+
+.parrafoContenido{
+    font-size: 24px;
+    font-family: "Montserrat", sans-serif;
+}
+/*
+
+p {
+   margin: 10px;
+   border: 2px solid red;
+   padding: 5px;
+}
+*/
+.Presentacion{
+    padding: 6% 15%;
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.presentacionContenido{
+    width: 615px;
+    display:flex;
+    flex-direction: column;
+    gap: 40px;
+
+}
+
+.presentacionContenido_curriculum {
+    display:flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.presentacion_enlace_subtitulos{
+    font-family: 'krona one', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.presetacionEnlace{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+.enlaceLink{
+    width: 378px;
+    text-align: center;
+    padding: 21.5px 0;
+    border-radius: 8px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    text-decoration: none;
+    color:#f6f6f6;
+    border: 10px solid #22D4FD;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.enlaceLink:hover{
+    cursor: pointer;
+    background-color: #272727;
+    padding: 3%;
+}
+
+.footer{
+    background-color: #22D4FD;
+    padding: 24px;
+    color:#000000;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.presentacion__contenido__texto a{
+    text-decoration: none;
+    color: #22D4FD;
+}
